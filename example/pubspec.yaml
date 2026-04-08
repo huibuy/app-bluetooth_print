@@ -1,0 +1,21 @@
+name: bluetooth_print_example
+description: Demonstrates how to use the bluetooth_print plugin.
+publish_to: none
+version: 3.0.0+1
+environment:
+  sdk: '>=3.1.1 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  bluetooth_print:
+    path: ../
+flutter:
+  uses-material-design: true
+  assets:
+  - assets/images/
+  - assets/images/guide3.png
+  - assets/images/bluetooth_print.png
